@@ -1,0 +1,194 @@
+body{
+
+    background-color: black;
+}
+.container{
+    max-width: 1200px;
+    margin-right: 30px;
+    margin-left: 30px;
+
+    
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    background-color: gray;
+    width: 100%;
+    height: 60px;
+    text-align: center;
+    align-items: center;
+    color: rgb(12, 12, 12);
+    border-radius: 15px;
+    position: relative;
+    margin-top: 50px;
+    padding: 5px;
+
+}
+nav,a{
+    
+    justify-content: end;
+    display: flex;
+    gap:25px;
+    text-decoration: none;
+    color: rgb(14, 13, 13);
+    font-size: 23px;
+    font-weight: 700;
+    margin-right: 10px;
+}
+.logo{
+
+    margin-left: 30px;
+    font-size: 35px;
+    font-weight: 800;
+}
+nav a:hover{
+    color: cyan;
+}
+#front{
+    margin-top: 20px; 
+    bottom: 30px;   
+}
+#home{
+    display: flex;
+    gap: 20px;
+    color: white;
+    position: relative;
+    margin-top: 80px;
+    font-size: 25px;
+    font-weight: 800;
+    
+}
+
+
+.home-contact{
+    display: flex; 
+
+    
+}
+#home h1{
+    color: cyan;
+}
+img{
+    display: inline;
+    width: 350px;
+    height: 350px;
+    justify-items: flex-end;
+    border: 2px solid black;
+    border-radius: 150px;
+    filter: drop-shadow(2px 2px 30px cyan);
+    position: relative;
+    margin-left: 40px;
+    margin-top: 60px;
+    
+}
+.btn{
+    border: 2px solid rgb(247, 241, 241);
+    background-color: aquamarine;
+    width: 180px;
+    height: 50px;
+    justify-content: center;
+    color: rgb(7, 7, 7);
+    text-align: center;
+    align-items: center;
+    border-radius: 20px;
+    position: relative;
+    margin-left: 40px;
+   filter:drop-shadow( 2px 2px 5px cyan);
+   
+
+}
+.btn:hover{
+    background-color: cyan;
+    color: black;
+}
+#About{
+    text-align: center;
+}
+#About{
+    font-size: 25px;
+    color: white;
+   
+}
+
+#About h2{
+    color: cyan;
+}
+#About h3{
+    color:rgb(206, 62, 110) ;
+}
+#Education{
+    text-align: center;
+    bottom: 10px;
+    
+}
+#Education h1{
+    color: cyan;
+}
+#Education h3{
+     color: rgb(206, 47, 100);
+}
+#Education p{
+    font-size: 28px;
+}
+
+
+.box {
+    border: 2px solid;
+    text-align: center;
+    font-size: 22px;
+    border-radius: 10px;
+    color: white;
+
+}
+#Skills{
+    padding: 10px  ;
+    margin-left: 50px;
+    font-size: 28px;
+    font-weight: 600;
+    color: white;
+    
+}
+#Skills h2{
+    color: cyan;
+}
+table{
+    width: 100%;
+    height: 500px;
+    border: 2px solid rgb(243, 235, 235);
+    text-align: center;
+    bottom: 10px;
+    color: white;
+}
+th,td{
+     border: 2px solid rgb(230, 222, 222);
+}
+#contact{
+    color: white;
+    font-size: 22px;
+    margin: 30px;
+}
+#contact h1{
+    color: cyan;
+}
+.btn-box{
+    display: flex;
+    border: 2px solid rgb(247, 241, 241);
+    background-color: aquamarine;
+    width: 80px;
+    height: 50px;
+    justify-content: center;
+    color: rgb(7, 7, 7);
+    text-align: center;
+    align-items: center;
+    border-radius: 100px;
+    position: relative;
+
+   filter:drop-shadow( 2px 2px 5px cyan);
+   margin-left: 70%;
+
+}
+.btn:hover{
+    background-color: cyan;
+    color: black;
+}
+
